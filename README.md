@@ -8,6 +8,7 @@
 
 [![Latest Release](https://img.shields.io/github/v/release/yavuz21/agentic-tv?style=for-the-badge&color=38bdf8)](https://github.com/yavuz21/agentic-tv/releases/latest)
 [![Platform](https://img.shields.io/badge/Android%20TV-11%E2%80%9314%2B-0f172a?style=for-the-badge&logo=android)](https://github.com/yavuz21/agentic-tv/releases/latest)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/muratyavuzakarsu)
 
 <br/>
 
@@ -21,7 +22,7 @@
 
 ## Download & Installation
 
-1. Download **`AgenticTVLauncher.apk`** from the [Latest Release (v3.0)](https://github.com/yavuz21/agentic-tv/releases/latest).
+1. Download **`AgenticTVLauncher.apk`** from the [Latest Release (v4.0)](https://github.com/yavuz21/agentic-tv/releases/latest).
 2. Install it on your Android TV / Google TV device (via USB drive, Send Files to TV, or ADB).
 3. Launch **Agentic TV** and grant the requested permissions (Microphone, Overlay, Camera, and Accessibility for on-screen AI control).
 4. **Automatic OTA Updates:** Once installed, open `Settings → Home Settings → Updates` to check, verify, and install future releases directly on your TV.
@@ -64,3 +65,17 @@ Clean grouped sections with live microphone telemetry, status pills, QR setup, a
 - **Live Camera Wall & Low-RAM USB DVR:** Auto-displays connected TV USB webcams plus up to 12 network cameras, optional `:8788` MJPEG LAN stream, motion/face wake, and toggleable rolling USB drive DVR recording.
 - **Media, Calendar & Alarms:** Full-screen *Now Playing* with synced lyrics & DLNA/UPnP browser, Family Calendar (Month/Week/Day with national & religious holidays and `.ics` feeds), and offline sunrise alarms & timers.
 - **MCP Server Support:** Connect external Streamable HTTP Model Context Protocol (MCP) servers and Home Assistant tools.
+
+---
+
+## Support the Project
+
+If you enjoy **Agentic TV** and want to support ongoing development, you can buy me a coffee! ☕
+
+<div align="center">
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20Agentic%20TV-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/muratyavuzakarsu)
+
+**https://buymeacoffee.com/muratyavuzakarsu**
+
+</div>
