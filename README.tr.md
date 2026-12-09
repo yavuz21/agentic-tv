@@ -8,6 +8,7 @@
 
 [![Son Sürüm](https://img.shields.io/github/v/release/yavuz21/agentic-tv?style=for-the-badge&color=38bdf8&label=Son%20S%C3%BCr%C3%BCm)](https://github.com/yavuz21/agentic-tv/releases/latest)
 [![Platform](https://img.shields.io/badge/Android%20TV-11%E2%80%9314%2B-0f172a?style=for-the-badge&logo=android)](https://github.com/yavuz21/agentic-tv/releases/latest)
+[![Kahve Ismarla](https://img.shields.io/badge/Kahve%20Ismarla-Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/muratyavuzakarsu)
 
 <br/>
 
@@ -21,7 +22,7 @@
 
 ## İndirme ve Kurulum
 
-1. [Son Sürüm (v3.0)](https://github.com/yavuz21/agentic-tv/releases/latest) sayfasından **`AgenticTVLauncher.apk`** dosyasını indirin.
+1. [Son Sürüm (v4.0)](https://github.com/yavuz21/agentic-tv/releases/latest) sayfasından **`AgenticTVLauncher.apk`** dosyasını indirin.
 2. Android TV / Google TV cihazınıza kurun (USB bellek, Send Files to TV veya ADB ile).
 3. **Agentic TV**'yi açın ve istenen izinleri verin (Mikrofon, Ekran Üstü Gösterim, Kamera ve ekranda tıklama/reklam atlama için Erişilebilirlik).
 4. **Otomatik OTA Güncelleme:** Uygulama içinden `Ayarlar → Ana Ekran Ayarları → Güncellemeler` menüsünden yeni sürümleri doğrudan TV'nizde indirip sertifika doğrulamasıyla kurabilirsiniz.
@@ -64,3 +65,17 @@ Canlı mikrofon göstergesi, durum rozetleri, QR kurulumu ve sadeleştirilmiş g
 - **Canlı Kamera Duvarı ve Düşük RAM USB DVR:** TV'ye bağlı USB kamerayı otomatik gösterir, 12 adede kadar ağ kamerası eklenir; isteğe bağlı `:8788` yerel ağ yayını, hareket/yüz ile uyandırma ve USB belleğe döngüsel DVR kayıt özelliği sunar.
 - **Medya, Takvim ve Alarmlar:** Senkron şarkı sözlü *Şimdi Çalıyor* ve DLNA medya tarayıcısı, resmî/dinî bayramları gösteren Ay/Hafta/Gün görünümlü Aile Takvimi ve gün doğumu efektli yerel alarmlar.
 - **MCP Sunucu Desteği:** Streamable HTTP destekli harici MCP araçlarını ve Home Assistant sunucularını doğrudan bağlayın.
+
+---
+
+## Projeyi Destekle
+
+**Agentic TV**'yi beğeniyorsanız ve geliştirilmesine katkıda bulunmak isterseniz bana bir kahve ısmarlayabilirsiniz! ☕
+
+<div align="center">
+
+[![Kahve Ismarla](https://img.shields.io/badge/Kahve%20Ismarla-Agentic%20TV'yi%20Destekle-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/muratyavuzakarsu)
+
+**https://buymeacoffee.com/muratyavuzakarsu**
+
+</div>
