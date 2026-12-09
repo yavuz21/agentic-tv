@@ -29,6 +29,44 @@
 
 ---
 
+## `"Hey Friday"` Nasıl Çalışır? (Mikrofon ve Kumanda Kullanımı)
+
+Agentic TV, televizyonunuzun donanımına göre hem **eller serbest sesli uyandırma** hem de **kumanda üzerinden kullanım** sunar:
+
+| TV Donanımı | Friday Nasıl Tetiklenir? |
+| :--- | :--- |
+| **USB ile Bağlı Kamera / Mikrofon veya TV Dahili Mikrofonu Varsa** | **Eller Serbest `"Hey Friday"`:** Çevrimdışı uyandırma motoru arka planda sürekli dinler. Kumandaya dokunmadan oturduğunuz yerden **`"Hey Friday"`** diyerek asistanı doğrudan başlatabilirsiniz. *(USB kamera bağlıysa Canlı Kamera, hareket/yüz ile uyandırma ve USB DVR kaydı da otomatik aktif olur.)* |
+| **USB veya Dahili TV Mikrofonu Yoksa (Sadece Sesli Kumanda Varsa)** | **Kumanda Üzerinden Kullanım:** Bluetooth TV kumandaları yalnızca tuşa basıldığında mikrofonu açtığı için eller serbest `"Hey Friday"` uyandırması çalışmaz. Bunun yerine **kumandadaki Asistan / Mikrofon tuşuna basarak** Friday'i başlatıp sesli komut verebilirsiniz. |
+
+> **Kumanda Kullanıcıları için İpucu:** `Ayarlar → Yapay Zekâ Asistanı` menüsünden **Kumanda Asistan Tuşu** seçeneğini açın ve **Varsayılan Asistan Uygulaması** bölümünden **Agentic TV**'yi seçin; böylece kumandadaki mikrofon tuşu doğrudan Friday'i açar.
+
+---
+
+## API Anahtarı (API Key) Nedir ve Nasıl Kurulur?
+
+### API Anahtarı (API Key) Nedir?
+**API anahtarı**, yapay zekâ sağlayıcılarının (Google Gemini, OpenRouter, OpenAI, Anthropic Claude, Groq, DeepSeek vb.) size verdiği kişisel erişim şifresidir. **Agentic TV**, sorularınızı yanıtlamak, TV'yi sesle kontrol etmek ve ana ekrana canlı Bento kartları oluşturmak için bu anahtarla doğrudan seçtiğiniz yapay zekâ servisine bağlanır.
+
+- **Güvenli ve Doğrudan Bağlantı:** API anahtarınız yalnızca **kendi televizyonunuzda yerel olarak saklanır** ve doğrudan seçtiğiniz sağlayıcıya gider; arada hiçbir Agentic TV sunucusu yoktur.
+- **Ücretsiz ve Ücretli Seçenekler:** **Google AI Studio (Gemini)**, **OpenRouter** (ücretsiz modeller) ve **Groq** gibi servislerle ücretsiz olarak hemen kullanmaya başlayabilirsiniz.
+- **API Anahtarı Olmadan Yerel Yapay Zekâ:** Ev ağınızdaki bir bilgisayarda **Ollama**, **LM Studio**, **llama.cpp** veya **vLLM** çalıştırıyorsanız hiçbir bulut API anahtarına gerek kalmadan yerel sunucu adresinizle bağlanabilirsiniz.
+
+### Adım Adım Yapay Zekâ Kurulumu
+1. **API Anahtarınızı Alın** (tercih ettiğiniz bir sağlayıcıdan):
+   - **Google Gemini:** [aistudio.google.com/apikey](https://aistudio.google.com/apikey)
+   - **OpenRouter** *(ücretsiz modeller dâhil 100+ model tek anahtarla)*: [openrouter.ai/keys](https://openrouter.ai/keys)
+   - **OpenAI:** [platform.openai.com/api-keys](https://platform.openai.com/api-keys)
+   - **Anthropic Claude:** [console.anthropic.com](https://console.anthropic.com)
+   - **Groq / DeepSeek:** [console.groq.com](https://console.groq.com) · [platform.deepseek.com](https://platform.deepseek.com)
+2. TV'nizde **`Ayarlar → Yapay Zekâ Asistanı`** ekranını açın.
+3. Kullanmak istediğiniz **Yapay Zekâ Sağlayıcısını** ve **Modeli** seçin.
+4. Anahtarınızı iki yoldan biriyle girin:
+   - **Telefon QR Kurulumu (Önerilen):** **`Yapay Zekâ / Yerel Sunucuyu Düzenle (QR)`** seçeneğine tıklayın, aynı Wi-Fi ağındaki telefonunuzla ekrandaki QR kodu okutun, API anahtarınızı veya yerel sunucu adresinizi yapıştırıp kaydedin.
+   - **Elle Giriş:** **`Sunucu Adresi / API Anahtarını Elle Gir`** seçeneğiyle TV klavyesinden doğrudan yazın.
+5. **Sesli Asistan** anahtarının **Açık** olduğundan emin olun; artık USB/dahili mikrofonla **`"Hey Friday"`** diyerek ya da **kumanda tuşuyla** Friday'i kullanmaya hazırsınız!
+
+---
+
 ## Ekran Görüntüleri
 
 ### Birleşik Kontrol Merkezi ve Ana Ekran Ayarları
